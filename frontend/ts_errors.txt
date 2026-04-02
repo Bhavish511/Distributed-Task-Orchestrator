@@ -1,0 +1,9 @@
+src/components/common/ErrorBoundary.tsx(22,21): error TS6133: 'error' is declared but its value is never read.
+src/components/common/ErrorBoundary.tsx(22,35): error TS6133: 'errorInfo' is declared but its value is never read.
+src/components/dashboard/ActivityChart.tsx(1,27): error TS6133: 'useEffect' is declared but its value is never read.
+src/hooks/useWebSocket.ts(29,24): error TS6133: 'frame' is declared but its value is never read.
+src/main.tsx(7,8): error TS2882: Cannot find module or type declarations for side-effect import of './index.css'.
+src/pages/SettingsPage.tsx(2,28): error TS6133: 'Wifi' is declared but its value is never read.
+src/pages/TasksPage.tsx(11,44): error TS6133: 'UpdateTaskRequest' is declared but its value is never read.
+src/store/taskStore.ts(36,31): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/store/taskStore.ts(38,30): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
